@@ -84,5 +84,6 @@ if file:
     c1.image(base, caption="Input (128x128)", use_container_width=True)
     c2.image(overlay, caption="Grad-CAM heatmap", use_container_width=True)
 
-    st.bar_chart({class_names[i]: float(probs[i]) for i in range(4)})
-    st.caption("The heatmap shows regions influencing the model's decision, not the exact tumor location.")
+        for i in range(4):
+        st.write(f"{class_names[i]}: {probs[i]*100:.1f}%")
+        st.progress(float(probs[i]))
