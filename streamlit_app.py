@@ -84,6 +84,6 @@ if file:
     c1.image(base, caption="Input (128x128)", use_container_width=True)
     c2.image(overlay, caption="Grad-CAM heatmap", use_container_width=True)
 
-        for i in range(4):
+    for i in range(4):
         st.write(f"{class_names[i]}: {probs[i]*100:.1f}%")
         st.progress(float(probs[i]))
