@@ -1,6 +1,0 @@
-torch
-torchvision
-streamlit
-numpy<2
-pillow
-matplotlib
